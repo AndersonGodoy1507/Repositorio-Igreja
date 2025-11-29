@@ -1,0 +1,67 @@
+
+:root {
+  --bg: #fff;
+  --text: #333;
+  --card: #eee;
+}
+
+.theme-roxo {
+  --bg: #f3e8ff;
+  --card: #e9d5ff;
+  --text: #4b0082;
+}
+
+.theme-verde {
+  --bg: #e6ffe8;
+  --card: #c8f7cb;
+  --text: #0b6623;
+}
+
+.theme-vermelho {
+  --bg: #ffe8e8;
+  --card: #ffcccc;
+  --text: #8b0000;
+}
+
+.theme-branco {
+  --bg: #ffffff;
+  --card: #f0f0f0;
+  --text: #444;
+}
+
+.app {
+  background: var(--bg);
+  min-height: 100vh;
+  color: var(--text);
+  font-family: sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: var(--card);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
